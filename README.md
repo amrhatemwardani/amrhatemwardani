@@ -1,50 +1,25 @@
-# 👋 Hello, World!
+# 👋 Hey, I’m Amr Hatem Farouk
 
-I'm **Amr Hatem Farouk**, a passionate student and aspiring **Data Analyst** & **AI Engineer** from Egypt 🇪🇬  
-Currently pursuing a degree in **Communication and Information Engineering** at Zewail City.  
-I love working with **data**, building **smart systems**, and making complex things easy to understand.
+### Aspiring Data Analyst & AI Engineer · CIE student · professional “one more tweak” merchant
 
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula)](https://github.com/piyushsuthar/github-readme-quotes)
+I like turning messy data into useful stories and making smart systems feel a little less intimidating. Currently studying Communication and Information Engineering at Zewail City.
 
----
+> My debugging process: stare at the error, say “that’s weird,” change one thing, then claim that was the plan.
 
-## 📚 Currently Learning & Exploring
+## 🎮 Current side quests
 
-[<img src="https://img.shields.io/badge/Python-282C34?logo=python&logoColor=3776AB" alt="Python" height="25"/>](#)  
-[<img src="https://img.shields.io/badge/NumPy-282C34?logo=numpy&logoColor=013243" alt="NumPy" height="25"/>](#)  
-[<img src="https://img.shields.io/badge/Pandas-282C34?logo=pandas&logoColor=150458" alt="Pandas" height="25"/>](#)  
-[<img src="https://img.shields.io/badge/Matplotlib-282C34?logo=matplotlib&logoColor=white" alt="Matplotlib" height="25"/>](#)  
-[<img src="https://img.shields.io/badge/Machine%20Learning-282C34?logo=scikit-learn&logoColor=F7931E" alt="ML" height="25"/>](#)  
-[<img src="https://img.shields.io/badge/Deep%20Learning-282C34?logo=tensorflow&logoColor=FF6F00" alt="Deep Learning" height="25"/>](#)  
+- 📊 **Data:** Python, NumPy, pandas, Matplotlib, Excel
+- 🤖 **AI/ML:** exploring machine learning and deep learning (one notebook, three plot twists at a time)
+- 🧰 **Also in the toolkit:** C++, MATLAB, Git, Jupyter
+- 🚀 **Favorite project:** [EXAMLY](https://amrhatemwardani.github.io/zc-finals-timing/) — finals planning, minus the panic-tab multiverse
 
----
+## 🧠 Current dev status
 
-## 🛠 Tools & Skills
+- In my “learn it by building it” era
+- “Works on my machine” is a very confident opening statement
+- If a bug disappears when I screen-share, it was shy
+- Every spreadsheet has a backstory
 
-[<img src="https://img.shields.io/badge/C++-282C34?logo=c%2B%2B&logoColor=00599C" alt="C++" height="25"/>](#)  
-[<img src="https://img.shields.io/badge/MATLAB-282C34?logo=mathworks&logoColor=orange" alt="MATLAB" height="25"/>](#)  
-[<img src="https://img.shields.io/badge/Excel-282C34?logo=microsoft-excel&logoColor=217346" alt="Excel" height="25"/>](#)  
-[<img src="https://img.shields.io/badge/Git-282C34?logo=git&logoColor=F05032" alt="Git" height="25"/>](#)  
-[<img src="https://img.shields.io/badge/Jupyter-282C34?logo=jupyter&logoColor=F37626" alt="Jupyter" height="25"/>](#)  
+## 🤝 Find me
 
----
-
-## 🎓 Education
-
-**Zewail City of Science and Technology**  
-_BSc in Communication and Information Engineering_  
-📅 2023 – 2027 (Expected) |
-
----
-
-
-
-## 📫 Contact Me
-
-[<img src="https://img.shields.io/badge/LinkedIn-282C34?logo=linkedin&logoColor=0077B5" height="25" />](https://www.linkedin.com/in/amr-hatem-3b55082a2)  
-📧 Email: [amrhatemwardani@gmail.com](mailto:amrhatemwardani@gmail.com)  
-📍 Location: Giza – Cairo, Egypt  
-
----
-
-> “Data is the new oil, and I'm learning how to refine it.”
+[LinkedIn](https://www.linkedin.com/in/amr-hatem-3b55082a2) · [My projects](https://github.com/amrhatemwardani?tab=repositories)
